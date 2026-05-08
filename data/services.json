@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "briefcase",
+    "title": "Reclutamiento Internacional",
+    "description": "Conexión directa con empresas polacas líderes en logística, manufactura, tecnología y servicios."
+  },
+  {
+    "icon": "file-check",
+    "title": "Asesoría Migratoria",
+    "description": "Acompañamiento legal experto en visados, permisos y trámites con las autoridades europeas."
+  },
+  {
+    "icon": "stamp",
+    "title": "Permisos y Documentación",
+    "description": "Gestión integral de la Karta Pobytu, permisos de trabajo y validación documental."
+  },
+  {
+    "icon": "repeat",
+    "title": "Cambio de Empleo",
+    "description": "Asesoría estratégica para transicionar a nuevas oportunidades sin perder tu estatus legal."
+  },
+  {
+    "icon": "shield-check",
+    "title": "Legalización de Estancia",
+    "description": "Procesos formales para asegurar tu residencia legal y estabilidad a largo plazo en Polonia."
+  },
+  {
+    "icon": "heart-handshake",
+    "title": "Acompañamiento en Polonia",
+    "description": "Soporte local en alojamiento, idioma e integración cultural desde tu primer día."
+  }
+]

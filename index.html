@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Polonia LATAM — Tu nueva vida en Europa comienza hoy</title>
+<meta name="description" content="Conectamos el talento de Latinoamérica con las empresas líderes en el corazón de Europa. Acompañamiento migratorio y laboral integral en Polonia." />
+<meta name="keywords" content="trabajar en Polonia, migrar a Europa, empleo legal Polonia, reclutamiento internacional, visa de trabajo Polonia" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="styles.css" />
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#B22234',
+        'brand-red-deep': '#C8102E',
+        'brand-blue': '#003399',
+        'brand-black': '#1A1A1A',
+      },
+      fontFamily: {
+        'display': ['Poppins', 'sans-serif'],
+        'body': ['Inter', 'sans-serif'],
+      }
+    }
+  }
+}
+</script>
+</head>
+<body class="font-body bg-white text-brand-black antialiased">
+
+<div id="page-loader" class="page-loader">
+  <div class="loader-inner">
+    <div class="loader-logo">
+      <div class="loader-logo-mark">
+        <span>P</span>
+      </div>
+      <div class="loader-brand">Polonia<span>LATAM</span></div>
+    </div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+    <div class="loader-text">Preparando tu camino a Europa...</div>
+  </div>
+</div>
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-5 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2.5">
+      <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-brand-red to-brand-red-deep flex items-center justify-center shadow-lg">
+        <span class="text-white font-display font-bold text-lg">P</span>
+      </div>
+      <span class="font-display font-semibold text-lg tracking-tight nav-logo-text">Polonia<span class="text-brand-red">LATAM</span></span>
+    </a>
+    <ul class="hidden lg:flex items-center gap-9 text-sm font-medium nav-links">
+      <li><a href="#nosotros" class="hover:text-brand-red transition-colors">Nosotros</a></li>
+      <li><a href="#servicios" class="hover:text-brand-red transition-colors">Servicios</a></li>
+      <li><a href="#vacantes" class="hover:text-brand-red transition-colors">Vacantes</a></li>
+      <li><a href="#proceso" class="hover:text-brand-red transition-colors">Proceso</a></li>
+      <li><a href="#testimonios" class="hover:text-brand-red transition-colors">Testimonios</a></li>
+      <li><a href="#faq" class="hover:text-brand-red transition-colors">FAQ</a></li>
+    </ul>
+    <div class="flex items-center gap-3">
+      <a href="https://wa.me/message/42VMWIDJJ2UVL1" target="_blank" rel="noopener" class="hidden md:inline-flex items-center gap-2 text-sm font-medium nav-login">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        Asesor
+      </a>
+      <a href="https://polonialatam.glide.page/dl/a400f7/S/3d7e62/r/nROwovCAdgHMQewbfx1W" target="_blank" rel="noopener" class="btn-primary inline-flex items-center gap-2 text-sm">
+        Aplicar
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero relative min-h-screen flex items-center overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <img src="assets/555e3bdd7415bef7_corporate_professionals_warsaw_office_index_0.jpeg" alt="Profesionales en Varsovia" class="w-full h-full object-cover scale-105" id="heroImg" />
+    <div class="absolute inset-0 bg-gradient-to-r from-brand-black/90 via-brand-black/70 to-brand-black/30"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-brand-black/60 via-transparent to-transparent"></div>
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-32 w-full">
+    <div class="max-w-3xl">
+      <div class="reveal flex items-center gap-2 mb-8">
+        <span class="flex h-2 w-2 relative">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-red opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-red"></span>
+        </span>
+        <span class="text-white/80 text-xs font-medium tracking-[0.2em] uppercase">Movilidad Laboral Europa · 2026</span>
+      </div>
+
+      <h1 class="reveal font-display font-bold text-white text-5xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight mb-7">
+        El primer paso hacia <br/>
+        una vida estable <br/>
+        en <span class="text-gradient-red">Polonia</span>.
+      </h1>
+
+      <p class="reveal text-white/75 text-lg md:text-xl max-w-xl leading-relaxed mb-10 font-light">
+        Te acompañamos en todo tu proceso migratorio y laboral — desde Latinoamérica hasta tu llegada y estabilidad en Europa. Seguridad jurídica y oportunidades reales.
+      </p>
+
+      <div class="reveal flex flex-col sm:flex-row gap-4 mb-20">
+        <a href="https://polonialatam.glide.page/dl/a400f7/S/3d7e62/r/nROwovCAdgHMQewbfx1W" target="_blank" rel="noopener" class="btn-primary btn-lg inline-flex items-center justify-center gap-2">
+          Aplicar ahora
+          <i data-lucide="arrow-right" class="w-5 h-5"></i>
+        </a>
+        <a href="https://wa.me/message/42VMWIDJJ2UVL1" target="_blank" rel="noopener" class="btn-outline-light btn-lg inline-flex items-center justify-center gap-2">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+          Hablar con un asesor
+        </a>
+      </div>
+
+      <div class="reveal grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-10 max-w-3xl">
+        <div class="stat-item">
+          <div class="flex items-baseline gap-1">
+            <span class="stat-number font-display font-bold text-3xl md:text-4xl text-white" data-target="150">0</span>
+            <span class="text-brand-red font-display font-bold text-2xl md:text-3xl">+</span>
+          </div>
+          <p class="text-white/60 text-xs md:text-sm mt-1 tracking-wide">Empresas aliadas</p>
+        </div>
+        <div class="stat-item">
+          <div class="flex items-baseline gap-1">
+            <span class="stat-number font-display font-bold text-3xl md:text-4xl text-white" data-target="420">0</span>
+            <span class="text-brand-red font-display font-bold text-2xl md:text-3xl">+</span>
+          </div>
+          <p class="text-white/60 text-xs md:text-sm mt-1 tracking-wide">Vacantes semanales</p>
+        </div>
+        <div class="stat-item">
+          <div class="flex items-baseline gap-1">
+            <span class="stat-number font-display font-bold text-3xl md:text-4xl text-white" data-target="3800">0</span>
+            <span class="text-brand-red font-display font-bold text-2xl md:text-3xl">+</span>
+          </div>
+          <p class="text-white/60 text-xs md:text-sm mt-1 tracking-wide">Personas asesoradas</p>
+        </div>
+        <div class="stat-item">
+          <div class="flex items-baseline gap-1">
+            <span class="stat-number font-display font-bold text-3xl md:text-4xl text-white" data-target="8">0</span>
+            <span class="text-brand-red font-display font-bold text-2xl md:text-3xl">+</span>
+          </div>
+          <p class="text-white/60 text-xs md:text-sm mt-1 tracking-wide">Años de experiencia</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden md:flex flex-col items-center gap-2 text-white/50">
+    <span class="text-[10px] tracking-[0.3em] uppercase">Scroll</span>
+    <div class="w-px h-10 bg-gradient-to-b from-white/50 to-transparent scroll-line"></div>
+  </div>
+</section>
+
+<section id="nosotros" class="py-28 md:py-40 bg-white relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+      <div class="lg:col-span-6 reveal-up">
+        <div class="relative">
+          <div class="absolute -inset-4 bg-gradient-to-br from-brand-red/10 to-brand-blue/10 rounded-3xl blur-2xl"></div>
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/5]">
+            <img src="assets/ea8f64f3034622bd_modern_polish_city_cinematic_sunset_index_2.jpeg" alt="Ciudad de Polonia" class="w-full h-full object-cover" />
+          </div>
+          <div class="absolute -bottom-8 -right-8 glass-card p-6 rounded-2xl shadow-2xl max-w-[240px] hidden md:block">
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center">
+                <i data-lucide="shield-check" class="w-5 h-5 text-brand-blue"></i>
+              </div>
+              <div>
+                <div class="font-display font-semibold text-sm">Legal UE</div>
+                <div class="text-xs text-gray-500">Certificado</div>
+              </div>
+            </div>
+            <p class="text-xs text-gray-600 leading-relaxed">Procesos conformes con la normativa europea vigente.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 reveal-up">
+        <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-5 block">Sobre Nosotros</span>
+        <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight mb-7">
+          Construimos <span class="text-brand-red">puentes</span> transatlánticos.
+        </h2>
+        <p class="text-gray-600 text-lg leading-relaxed mb-6 font-light">
+          En <span class="font-semibold text-brand-black">Polonia LATAM</span> no solo gestionamos empleos — diseñamos trayectorias de vida. Somos especialistas en movilidad laboral internacional enfocados en el mercado polaco, con un enfoque profundamente humano y jurídicamente riguroso.
+        </p>
+        <p class="text-gray-600 text-lg leading-relaxed mb-10 font-light">
+          Nuestra misión es eliminar las barreras burocráticas y culturales para que tu transición a la Unión Europea sea fluida, segura y exitosa.
+        </p>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div class="value-card">
+            <i data-lucide="eye" class="w-5 h-5 text-brand-red mb-3"></i>
+            <h4 class="font-display font-semibold mb-1">Transparencia</h4>
+            <p class="text-sm text-gray-500 leading-relaxed">Información clara en cada etapa.</p>
+          </div>
+          <div class="value-card">
+            <i data-lucide="scale" class="w-5 h-5 text-brand-red mb-3"></i>
+            <h4 class="font-display font-semibold mb-1">Responsabilidad</h4>
+            <p class="text-sm text-gray-500 leading-relaxed">Compromiso legal y ético.</p>
+          </div>
+          <div class="value-card">
+            <i data-lucide="award" class="w-5 h-5 text-brand-red mb-3"></i>
+            <h4 class="font-display font-semibold mb-1">Calidad</h4>
+            <p class="text-sm text-gray-500 leading-relaxed">Empresas verificadas y estables.</p>
+          </div>
+          <div class="value-card">
+            <i data-lucide="users" class="w-5 h-5 text-brand-red mb-3"></i>
+            <h4 class="font-display font-semibold mb-1">Acompañamiento 360°</h4>
+            <p class="text-sm text-gray-500 leading-relaxed">Antes, durante y después.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="py-28 md:py-40 bg-gradient-to-b from-white to-gray-50 relative">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 mb-20 items-end">
+      <div class="lg:col-span-7 reveal-up">
+        <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-5 block">Nuestros Servicios</span>
+        <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+          Soluciones integrales para tu nueva vida en <span class="text-brand-red">Europa</span>.
+        </h2>
+      </div>
+      <div class="lg:col-span-5 reveal-up">
+        <p class="text-gray-600 text-lg leading-relaxed font-light">
+          Seis servicios especializados que cubren cada dimensión de tu proyecto migratorio: desde el reclutamiento internacional hasta tu estabilidad a largo plazo en Polonia.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="services-grid"></div>
+
+    <div class="mt-20 reveal-up">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl group">
+        <img src="assets/5fd98a0fd2b0d833_professional_legal_migration_consultation_index_3.jpeg" alt="Asesoría legal profesional" class="w-full h-[320px] md:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105" />
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black/80 to-transparent"></div>
+        <div class="absolute inset-0 flex items-center">
+          <div class="max-w-xl p-10 md:p-16">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-6">
+              <i data-lucide="shield-check" class="w-3.5 h-3.5 text-white"></i>
+              <span class="text-white text-xs font-medium tracking-wide">Asesoría legal certificada</span>
+            </div>
+            <h3 class="font-display font-bold text-white text-3xl md:text-4xl leading-tight mb-5">
+              Respaldo jurídico en cada paso del camino.
+            </h3>
+            <p class="text-white/75 text-lg leading-relaxed mb-8 font-light">
+              Nuestro equipo de abogados especializados en derecho migratorio europeo garantiza la seguridad y legalidad de tu proceso.
+            </p>
+            <a href="https://wa.me/message/42VMWIDJJ2UVL1" target="_blank" rel="noopener" class="btn-primary inline-flex items-center gap-2">
+              Agendar consulta
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="vacantes" class="py-28 md:py-40 bg-white relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-br from-brand-red/5 to-transparent rounded-full blur-3xl -z-0"></div>
+  <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gradient-to-tr from-brand-blue/5 to-transparent rounded-full blur-3xl -z-0"></div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative z-10">
+    <div class="grid lg:grid-cols-12 gap-10 mb-16 items-end">
+      <div class="lg:col-span-7 reveal-up">
+        <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-5 block">Vacantes Disponibles</span>
+        <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+          Oportunidades reales, <span class="text-brand-red">contratos legales</span>.
+        </h2>
+      </div>
+      <div class="lg:col-span-5 reveal-up">
+        <p class="text-gray-600 text-lg leading-relaxed font-light">
+          Vacantes activas en empresas polacas verificadas. Salarios en zloty, alojamiento y permisos de trabajo gestionados por nuestro equipo legal.
+        </p>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-10 reveal-up" id="vacancy-filters"></div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="vacancies-grid"></div>
+
+    <div class="mt-14 text-center reveal-up">
+      <a href="https://polonialatam.glide.page/dl/a400f7/S/3d7e62/r/nROwovCAdgHMQewbfx1W" target="_blank" rel="noopener" class="btn-outline-dark inline-flex items-center gap-2">
+        Ver todas las vacantes
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="proceso" class="py-28 md:py-40 bg-gradient-to-b from-gray-50 via-white to-gray-50 relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative z-10">
+    <div class="text-center mb-20 reveal-up">
+      <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-5 block">Tu Camino a Polonia</span>
+      <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight max-w-4xl mx-auto">
+        Un proceso <span class="text-brand-red">claro</span>, en 7 pasos.
+      </h2>
+      <p class="text-gray-600 text-lg leading-relaxed font-light max-w-2xl mx-auto mt-6">
+        Desde tu registro inicial hasta tu acompañamiento en Polonia — cada etapa diseñada para darte seguridad y claridad.
+      </p>
+    </div>
+
+    <div class="relative" id="timeline-container">
+      <div class="timeline-line hidden lg:block"></div>
+      <div class="space-y-6 lg:space-y-16" id="timeline-steps"></div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonios" class="py-28 md:py-40 bg-brand-black text-white relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-brand-black via-brand-black to-[#2a0a10]"></div>
+  <div class="absolute top-1/4 left-1/4 w-[600px] h-[600px] bg-brand-red/10 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-brand-blue/10 rounded-full blur-3xl"></div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative z-10">
+    <div class="grid lg:grid-cols-12 gap-10 mb-20 items-end">
+      <div class="lg:col-span-7 reveal-up">
+        <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-5 block">Historias Reales</span>
+        <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+          Latinoamericanos que ya viven su <span class="text-gradient-red">sueño europeo</span>.
+        </h2>
+      </div>
+      <div class="lg:col-span-5 reveal-up">
+        <div class="flex items-center gap-6 mb-4">
+          <div class="flex -space-x-3">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-red to-brand-red-deep border-2 border-brand-black flex items-center justify-center text-xs font-bold">CO</div>
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-green-600 to-green-700 border-2 border-brand-black flex items-center justify-center text-xs font-bold">MX</div>
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-red-700 to-yellow-500 border-2 border-brand-black flex items-center justify-center text-xs font-bold">PE</div>
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-yellow-500 to-blue-700 border-2 border-brand-black flex items-center justify-center text-xs font-bold">VE</div>
+          </div>
+          <div>
+            <div class="flex gap-0.5 text-yellow-400 mb-1">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-white/60 text-sm">4.9 / 5 · Basado en 820+ reseñas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="testimonials-grid"></div>
+  </div>
+</section>
+
+<section id="galeria" class="py-28 md:py-40 bg-white relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 mb-16 items-end">
+      <div class="lg:col-span-7 reveal-up">
+        <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-5 block">Galería Visual</span>
+        <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+          Así se vive y se trabaja en <span class="text-brand-red">Polonia</span>.
+        </h2>
+      </div>
+      <div class="lg:col-span-5 reveal-up">
+        <p class="text-gray-600 text-lg leading-relaxed font-light">
+          Un vistazo real a los entornos laborales, viviendas modernas y ciudades europeas donde nuestros candidatos construyen su nueva vida.
+        </p>
+      </div>
+    </div>
+
+    <div class="gallery-grid reveal-up" id="gallery-grid"></div>
+  </div>
+</section>
+
+<section id="mapa" class="py-28 md:py-40 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center mb-16 reveal-up">
+      <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-5 block">Presencia Nacional</span>
+      <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight max-w-4xl mx-auto">
+        Oportunidades en las principales <span class="text-brand-red">ciudades polacas</span>.
+      </h2>
+      <p class="text-gray-600 text-lg leading-relaxed font-light max-w-2xl mx-auto mt-6">
+        Colaboramos con empresas ubicadas en los polos económicos más importantes de Polonia.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 reveal-up">
+        <div class="map-wrapper">
+          <svg viewBox="0 0 600 520" class="poland-map" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="mapGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f8f8f8"/>
+                <stop offset="100%" stop-color="#eeeeee"/>
+              </linearGradient>
+              <filter id="mapShadow">
+                <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.08"/>
+              </filter>
+            </defs>
+            <path d="M 120 80 L 180 60 L 240 70 L 310 55 L 380 70 L 440 90 L 490 130 L 510 180 L 505 240 L 520 290 L 510 340 L 485 390 L 440 430 L 380 450 L 310 455 L 240 445 L 180 430 L 130 400 L 95 350 L 85 290 L 90 230 L 100 170 L 110 120 Z"
+                  fill="url(#mapGrad)" stroke="#d4d4d4" stroke-width="1.5" filter="url(#mapShadow)"/>
+            <path d="M 120 80 L 180 60 L 240 70 L 310 55 L 380 70 L 440 90 L 490 130 L 510 180 L 505 240 L 520 290 L 510 340 L 485 390 L 440 430 L 380 450 L 310 455 L 240 445 L 180 430 L 130 400 L 95 350 L 85 290 L 90 230 L 100 170 L 110 120 Z"
+                  fill="none" stroke="#B22234" stroke-width="0.5" stroke-dasharray="2 4" opacity="0.3"/>
+            <g id="map-cities"></g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 reveal-up">
+        <div class="cities-list" id="cities-list"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="partners" class="py-20 md:py-28 bg-white border-y border-gray-100 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 mb-10">
+    <div class="text-center reveal-up">
+      <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-4 block">Empresas Aliadas</span>
+      <h3 class="font-display font-semibold text-2xl md:text-3xl tracking-tight">
+        Colaboramos con líderes del mercado europeo
+      </h3>
+    </div>
+  </div>
+
+  <div class="partners-marquee">
+    <div class="partners-track" id="partners-track"></div>
+  </div>
+</section>
+
+<section id="faq" class="py-28 md:py-40 bg-gray-50 relative">
+  <div class="max-w-4xl mx-auto px-6 lg:px-10">
+    <div class="text-center mb-16 reveal-up">
+      <span class="text-brand-red text-xs font-semibold tracking-[0.25em] uppercase mb-5 block">Preguntas Frecuentes</span>
+      <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+        Todo lo que necesitas <span class="text-brand-red">saber</span>.
+      </h2>
+      <p class="text-gray-600 text-lg leading-relaxed font-light max-w-2xl mx-auto mt-6">
+        Resolvemos las dudas más comunes sobre el proceso migratorio y laboral en Polonia.
+      </p>
+    </div>
+
+    <div class="space-y-3 reveal-up" id="faq-list"></div>
+
+    <div class="mt-14 text-center reveal-up">
+      <p class="text-gray-600 mb-4">¿No encuentras tu respuesta?</p>
+      <a href="https://wa.me/message/42VMWIDJJ2UVL1" target="_blank" rel="noopener" class="btn-outline-dark inline-flex items-center gap-2">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        Habla con un asesor
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="aplicar" class="relative py-32 md:py-44 overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <img src="assets/ea8f64f3034622bd_modern_polish_city_cinematic_sunset_index_2.jpeg" alt="Polonia al atardecer" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-br from-brand-black/95 via-brand-black/85 to-brand-red/40"></div>
+  </div>
+
+  <div class="relative z-10 max-w-5xl mx-auto px-6 lg:px-10 text-center">
+    <div class="reveal-up inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-8">
+      <span class="flex h-2 w-2 relative">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-red opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-red"></span>
+      </span>
+      <span class="text-white text-xs font-medium tracking-[0.2em] uppercase">Aplicaciones abiertas</span>
+    </div>
+
+    <h2 class="reveal-up font-display font-bold text-white text-5xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight mb-8">
+      Tu nueva vida en <br/>
+      <span class="text-gradient-red">Europa</span> comienza hoy.
+    </h2>
+
+    <p class="reveal-up text-white/80 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-light mb-12">
+      Da el primer paso hacia estabilidad económica, contratos legales y una experiencia de vida transformadora en el corazón de la Unión Europea.
+    </p>
+
+    <div class="reveal-up flex flex-col sm:flex-row gap-4 justify-center mb-12">
+      <a href="https://polonialatam.glide.page/dl/a400f7/S/3d7e62/r/nROwovCAdgHMQewbfx1W" target="_blank" rel="noopener" class="btn-primary btn-lg inline-flex items-center justify-center gap-2">
+        Aplicar ahora
+        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+      </a>
+      <a href="https://wa.me/message/42VMWIDJJ2UVL1" target="_blank" rel="noopener" class="btn-whatsapp-lg inline-flex items-center justify-center gap-2">
+        <i data-lucide="message-circle" class="w-5 h-5"></i>
+        Hablar por WhatsApp
+      </a>
+    </div>
+
+    <div class="reveal-up flex flex-wrap justify-center gap-6 md:gap-10 pt-10 border-t border-white/10 max-w-3xl mx-auto">
+      <div class="flex items-center gap-2.5 text-white/70 text-sm">
+        <i data-lucide="shield-check" class="w-5 h-5 text-brand-red"></i>
+        <span>100% Legal</span>
+      </div>
+      <div class="flex items-center gap-2.5 text-white/70 text-sm">
+        <i data-lucide="lock" class="w-5 h-5 text-brand-red"></i>
+        <span>Datos protegidos</span>
+      </div>
+      <div class="flex items-center gap-2.5 text-white/70 text-sm">
+        <i data-lucide="clock" class="w-5 h-5 text-brand-red"></i>
+        <span>Respuesta en 24h</span>
+      </div>
+      <div class="flex items-center gap-2.5 text-white/70 text-sm">
+        <i data-lucide="badge-check" class="w-5 h-5 text-brand-red"></i>
+        <span>Sin costos ocultos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contacto" class="bg-brand-black text-white pt-20 pb-10 relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-brand-red/5 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-0 left-0 w-[300px] h-[300px] bg-brand-blue/5 rounded-full blur-3xl"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14 border-b border-white/10">
+      <div class="lg:col-span-4">
+        <a href="#" class="flex items-center gap-2.5 mb-5">
+          <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-red to-brand-red-deep flex items-center justify-center shadow-lg">
+            <span class="text-white font-display font-bold text-lg">P</span>
+          </div>
+          <span class="font-display font-semibold text-xl tracking-tight">Polonia<span class="text-brand-red">LATAM</span></span>
+        </a>
+        <p class="text-white/60 text-sm leading-relaxed mb-6 max-w-sm font-light">
+          Conectamos el talento latinoamericano con el mercado laboral europeo a través de procesos legales, seguros y acompañamiento 360°.
+        </p>
+        <div class="flex gap-2.5">
+          <a href="#" class="social-link"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+          <a href="#" class="social-link"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+          <a href="#" class="social-link"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+          <a href="#" class="social-link"><i data-lucide="youtube" class="w-4 h-4"></i></a>
+          <a href="#" class="social-link"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <h4 class="font-display font-semibold text-sm tracking-wide mb-5">Empresa</h4>
+        <ul class="space-y-3 text-sm text-white/60">
+          <li><a href="#nosotros" class="hover:text-white transition-colors">Nosotros</a></li>
+          <li><a href="#servicios" class="hover:text-white transition-colors">Servicios</a></li>
+          <li><a href="#proceso" class="hover:text-white transition-colors">Proceso</a></li>
+          <li><a href="#testimonios" class="hover:text-white transition-colors">Testimonios</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-2">
+        <h4 class="font-display font-semibold text-sm tracking-wide mb-5">Recursos</h4>
+        <ul class="space-y-3 text-sm text-white/60">
+          <li><a href="#vacantes" class="hover:text-white transition-colors">Vacantes</a></li>
+          <li><a href="#faq" class="hover:text-white transition-colors">Preguntas frecuentes</a></li>
+          <li><a href="#mapa" class="hover:text-white transition-colors">Ciudades</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Guía del migrante</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Documentos</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-4">
+        <h4 class="font-display font-semibold text-sm tracking-wide mb-5">Contacto</h4>
+        <ul class="space-y-4 text-sm">
+          <li class="flex items-start gap-3">
+            <i data-lucide="mail" class="w-4 h-4 text-brand-red mt-0.5 flex-shrink-0"></i>
+            <a href="mailto:info@polonialatam.com" class="text-white/70 hover:text-white transition-colors">info@polonialatam.com</a>
+          </li>
+          <li class="flex items-start gap-3">
+            <i data-lucide="message-circle" class="w-4 h-4 text-brand-red mt-0.5 flex-shrink-0"></i>
+            <a href="https://wa.me/message/42VMWIDJJ2UVL1" target="_blank" rel="noopener" class="text-white/70 hover:text-white transition-colors">WhatsApp · Contacto directo</a>
+          </li>
+          <li class="flex items-start gap-3">
+            <i data-lucide="map-pin" class="w-4 h-4 text-brand-red mt-0.5 flex-shrink-0"></i>
+            <span class="text-white/70">Varsovia, Polonia · Oficinas LATAM</span>
+          </li>
+          <li class="pt-3">
+            <h5 class="font-display font-semibold text-xs tracking-wide mb-2 text-white/80">Países donde operamos</h5>
+            <div class="flex flex-wrap gap-2">
+              <span class="country-badge">🇨🇴 Colombia</span>
+              <span class="country-badge">🇲🇽 México</span>
+              <span class="country-badge">🇵🇪 Perú</span>
+              <span class="country-badge">🇻🇪 Venezuela</span>
+              <span class="country-badge">🇪🇨 Ecuador</span>
+              <span class="country-badge">🇦🇷 Argentina</span>
+              <span class="country-badge">🇵🇱 Polonia</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-white/40 text-xs">
+        © 2026 Polonia LATAM. Todos los derechos reservados.
+      </p>
+      <ul class="flex flex-wrap gap-6 text-xs text-white/40">
+        <li><a href="#" class="hover:text-white transition-colors">Política de privacidad</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Términos y condiciones</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Protección de datos</a></li>
+        <li><a href="#" class="hover:text-white transition-colors">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/message/42VMWIDJJ2UVL1" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chatear por WhatsApp">
+  <span class="whatsapp-pulse"></span>
+  <svg viewBox="0 0 24 24" class="w-7 h-7 fill-current relative z-10">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+  </svg>
+</a>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
